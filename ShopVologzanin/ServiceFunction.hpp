@@ -14,6 +14,8 @@ bool IsNumber(const std::wstring& str);
 
 bool IsNotSame(const std::wstring& str, std::wstring* nameArr, size_t arrSize);
 
+int IsNotSame(const int& id, size_t* idArr, size_t arrSize);
+
 __forceinline void Err()
 {
 	std::wcout << L"Некорректный ввод";

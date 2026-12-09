@@ -143,6 +143,7 @@
     <ClCompile Include="Accounts.cpp" />
     <ClCompile Include="Autorization.cpp" />
     <ClCompile Include="Main.cpp" />
+    <ClCompile Include="Selling.cpp" />
     <ClCompile Include="ServiceFunction.cpp" />
     <ClCompile Include="Storage.cpp" />
     <ClCompile Include="Suplier.cpp" />

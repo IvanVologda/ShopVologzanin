@@ -27,6 +27,8 @@ void ChangeAccounts();
 void CreateNewAccount();
 void ShowUsers(int mode = 0);
 void ChangePass();
+void ChangeStatus();
+void DeleteAccount();
 
 void CreateSet();
 bool CheckLogin(const std::wstring &login);
