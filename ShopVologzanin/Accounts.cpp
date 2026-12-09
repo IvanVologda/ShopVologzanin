@@ -56,7 +56,7 @@ void ChangeAccounts()
 		}
 		else if (choose == L"3")
 		{
-
+			ChangePass();
 		}
 		else if (choose == L"4")
 		{
@@ -204,6 +204,7 @@ void CreateNewAccount()
 				statusArr[userSize - 1] = chooseStatus;
 				salesArr[userSize - 1] = 0.0;
 				fineArr[userSize - 1] = 0.0;
+				return;
 			}
 			else if (choose == L"2")
 			{
